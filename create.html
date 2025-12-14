@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create Blog</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Create New Blog ✍️</h1>
+        <p>Share your thoughts with the world</p>
+        <a href="index.html" class="btn back-btn">← Back to Home</a>
+    </header>
+
+    <!-- Blog Form -->
+    <section class="form-section">
+        <form id="blogForm" class="blog-form">
+
+            <div class="input-group">
+                <label>Blog Image URL</label>
+                <input type="text" id="image" placeholder="Enter image URL" required>
+            </div>
+
+            <div class="input-group">
+                <label>Blog Title</label>
+                <input type="text" id="title" placeholder="Enter blog title" required>
+            </div>
+
+            <div class="input-group">
+                <label>Author Name</label>
+                <input type="text" id="author" placeholder="Enter author name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Blog Content</label>
+                <textarea id="content" rows="6" placeholder="Write your blog content here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn submit-btn">🚀 Publish Blog</button>
+
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

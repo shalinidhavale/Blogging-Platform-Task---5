@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Blog</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="edit-header">
+        <h1>Edit Blog ✏️</h1>
+        <p>Update your blog content</p>
+        <a href="index.html" class="btn back-btn">← Back to Home</a>
+    </header>
+
+    <!-- Edit Form -->
+    <section class="form-section">
+        <form id="editForm" class="blog-form">
+
+            <div class="input-group">
+                <label>Blog Image URL</label>
+                <input type="text" id="editImage" placeholder="Enter image URL" required>
+            </div>
+
+            <div class="input-group">
+                <label>Blog Title</label>
+                <input type="text" id="editTitle" placeholder="Enter blog title" required>
+            </div>
+
+            <div class="input-group">
+                <label>Author Name</label>
+                <input type="text" id="editAuthor" placeholder="Enter author name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Blog Content</label>
+                <textarea id="editContent" rows="6" placeholder="Update your blog content..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn submit-btn">💾 Update Blog</button>
+
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

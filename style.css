@@ -1,0 +1,296 @@
+/* =========================
+   GLOBAL RESET & BASE
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f5f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* =========================
+   COMMON BUTTONS
+========================= */
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    background: linear-gradient(135deg, #1A2980, #26D0CE);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.back-btn {
+    margin-top: 15px;
+    background: linear-gradient(135deg, #1A2980, #26D0CE);
+}
+
+/* =========================
+   HEADER (INDEX & CREATE)
+========================= */
+.header {
+    text-align: center;
+    padding: 50px 20px;
+   background: linear-gradient(135deg, #1F1C2C, #928DAB);
+    color: #fff;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.header p {
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   BLOG LIST (INDEX)
+========================= */
+.blog-list {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.blog-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-6px);
+}
+
+.blog-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.blog-content {
+    padding: 20px;
+}
+
+.blog-content h3 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.blog-content small {
+    display: block;
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.blog-content p {
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.blog-actions a,
+.blog-actions button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+/* =========================
+   BLOG ACTION BUTTONS
+========================= */
+.blog-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.read-more,
+.edit-btn {
+    flex: 1;
+    text-align: center;
+    padding: 8px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    background: rgb(71, 127, 160);
+    color: #fff;
+}
+
+.edit-btn {
+    background: rgb(31, 163, 64);
+}
+
+.delete-btn {
+    flex: 1;
+    border: none;
+    text-align: center;
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 10px;
+    background: rgb(151, 17, 17);
+    color: #fff;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.delete-btn:hover,
+.read-more:hover,
+.edit-btn:hover {
+    opacity: 0.85;
+}
+
+/* =========================
+   FORM SECTION (CREATE & EDIT)
+========================= */
+.form-section {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.blog-form {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 0.95rem;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+    border-color: #667eea;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #1A2980, #26D0CE);
+    border: none;
+}
+
+/* =========================
+   VIEW BLOG PAGE
+========================= */
+.view-header {
+    background: linear-gradient(135deg, #1F1C2C, #928DAB);
+    padding: 40px 20px;
+    color: #fff;
+    text-align: center;
+    position: relative;
+}
+
+.back-link {
+    position: absolute;
+    left: 20px;
+    top: 20px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.view-header h1 {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.view-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.view-container img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.view-content {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.view-content p {
+    font-size: 1rem;
+    color: #444;
+}
+
+/* =========================
+   EDIT PAGE HEADER
+========================= */
+.edit-header {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #1F1C2C, #928DAB);
+    color: #fff;
+}
+
+.edit-header h1 {
+    font-size: 2.3rem;
+    margin-bottom: 10px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media (max-width: 768px) {
+    .header h1,
+    .edit-header h1,
+    .view-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .blog-actions {
+        flex-direction: column;
+    }
+
+    .back-link {
+        position: static;
+        display: inline-block;
+        margin-bottom: 15px;
+    }
+}
